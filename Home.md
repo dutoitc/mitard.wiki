@@ -22,3 +22,5 @@ jiraPrefix=SIREF- # if connected to Jira
 </pre>
 
 2. Launch main: java Main my_path_to/context.properties
+
+3. Point wamp or Apache to the productionPath and explore using a WEB browser
