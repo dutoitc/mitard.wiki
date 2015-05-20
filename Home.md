@@ -12,12 +12,13 @@ Feel free to contribute !
 Usage:
 
 1. Create a context.properties somewhere:
-`talendWorkspacePath=C:\\github\\Mitard\\mitard\\local\\MYPROJECT  # containing services, routes...
+<pre>
+talendWorkspacePath=C:\\github\\Mitard\\mitard\\local\\MYPROJECT  # containing services, routes...
 productionPath=C:\\github\\Mitard\\mitard\\local\\out  # where the website will be produced
 blacklist=.*TEST*,.*TEMPLATE.*,.*test_.*,.*Copy_of.*,.*MOCK.*,.*Old,.*Copy,.*_old # Adapt
 dotPath=C:\\Program Files (x86)\\Graphviz2.38\\bin # For dependencies writer
 jiraUrl=http://todo/jira/  # if connected to Jira
 jiraPrefix=SIREF- # if connected to Jira
-`
+</pre>
 
 2. Launch main: java Main my_path_to/context.properties
